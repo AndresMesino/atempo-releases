@@ -1,5 +1,22 @@
 # Registro de cambios de ATEMPO
 
+## 0.19.0 — 2026-11-30
+
+Las alarmas vuelven a sonar en el reloj, los medicamentos avisan como tú elijas y las alarmas se pueden personalizar con temas.
+
+### Novedades
+- Medicamentos: cada uno puede avisar con una notificación normal o con una alarma (suena como alarma hasta que registres o pospongas la toma), y con un aviso anticipado opcional de 5, 10, 15, 30 o 60 minutos («Toma de X en N min»).
+- Temas de alarma: en «Más opciones» de una alarma se elige el fondo de su pantalla (Predeterminado, Amanecer, Océano, Bosque, Aurora, Rosa o Carbón) y «Previsualizar» muestra cómo se verá, sin sonido ni vibración.
+
+### Correcciones
+- Reloj Amazfit: las alarmas «Una vez» ya no dejan de sonar en el reloj; antes, al sonar primero en el teléfono, el teléfono las desactivaba y el reloj creía que habían sido canceladas.
+- Selector de hora: AM y PM ahora se distinguen con claridad (el elegido va resaltado).
+
+### Mejoras
+- Selector de hora: al elegir una hora se sugiere AM o PM según el día. Para hoy se elige AM si la hora aún no pasó y PM si ya pasó; para mañana o después, AM. Si tocas AM o PM tú mismo, se respeta.
+- Medicamentos: pestañas «En tratamiento» y «Tratamientos anteriores»; un tratamiento con la fecha de fin ya pasada cuenta como anterior.
+- Medicamentos: la unidad de la dosis es un solo selector, y el campo ahora dice «Dosis por toma» (la cantidad de cada toma, no del tratamiento completo).
+
 ## 0.18.0 — 2026-11-24
 
 Llegan las notas con listas y la conexión con el reloj Amazfit.
