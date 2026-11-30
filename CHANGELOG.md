@@ -1,5 +1,16 @@
 # Registro de cambios de ATEMPO
 
+## 0.19.1 — 2026-11-30
+
+Menos notificaciones repetidas y botones que solo aparecen cuando sirven.
+
+### Correcciones
+- Medicamentos: «Registrar toma ahora» ya no queda habilitado después de registrar la toma. Se deshabilita, muestra desde cuándo vuelve a estar disponible y se habilita una hora antes de la siguiente toma (o si quedó una toma pasada sin registrar).
+- Tareas con aviso anticipado: cuando llega la hora de la tarea desaparece la notificación del aviso y queda solo la de la hora, como en los medicamentos.
+
+### Mejoras
+- Tareas: ya no hay botón «Sin fecha». Al crear o editar una tarea, tocar de nuevo «Hoy», «Mañana» o la fecha elegida la quita.
+
 ## 0.19.0 — 2026-11-30
 
 Las alarmas vuelven a sonar en el reloj, los medicamentos avisan como tú elijas y las alarmas se pueden personalizar con temas.
