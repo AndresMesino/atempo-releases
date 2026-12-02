@@ -1,5 +1,19 @@
 # Registro de cambios de ATEMPO
 
+## 0.20.0 — 2026-12-02
+
+Informes de errores con Firebase y las tomas con alarma suenan como una alarma de verdad.
+
+### Correcciones
+- Medicamentos: la notificación de una toma ya no se puede deslizar ni desaparece sola; queda fija hasta que la marques como tomada, la omitas o la pospongas.
+- Medicamentos con aviso tipo alarma: antes la alarma sonaba bajita y no ocupaba toda la pantalla. Ahora suena con la alarma de ATEMPO (pantalla completa, volumen y tono por defecto de Configuración) y, al detenerla, queda la notificación fija para marcar la toma.
+
+### Mejoras
+- Nuevo: ATEMPO puede enviar informes de errores (con la marca, el modelo y la versión de Android del teléfono) y avisar cuando una alarma no sonó o sonó con retraso, con su causa probable. No incluye nombres ni contenido. Se puede desactivar en Configuración › Informes de errores.
+- Medicamentos: la alarma de una toma tiene su propio diseño (fondo verde azulado y la etiqueta «Hora de tu medicamento»), distinto de las alarmas normales.
+- Medicamentos: al guardar uno, el mensaje dice cuánto falta para la próxima toma, como al guardar una alarma.
+- Al detener o dejar sonar la alarma de una toma, la notificación queda visible en silencio con los botones Tomada, Omitir y Posponer.
+
 ## 0.19.1 — 2026-11-30
 
 Menos notificaciones repetidas y botones que solo aparecen cuando sirven.
