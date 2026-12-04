@@ -1,5 +1,20 @@
 # Registro de cambios de ATEMPO
 
+## 0.21.0 — 2026-12-04
+
+Los eventos del calendario ahora se pueden repetir cada semana, mes, semestre o año, o cada cierto número de ellos.
+
+### Novedades
+- Eventos: nuevo selector «Repetir» con No se repite, Cada semana, Cada 2 semanas, Cada mes, Cada 2 meses, Cada 3 meses, Cada 6 meses (semestral), Cada año y Personalizado (un número y semanas, meses o años).
+- El evento aparece en todas sus repeticiones del calendario y la agenda, y el aviso se programa para la próxima vez.
+
+### Correcciones
+- Los eventos repetidos cada mes que caen el 29, 30 o 31 se pasan al último día de los meses más cortos (por ejemplo, el 28 de febrero) y vuelven a su día en los demás.
+
+### Mejoras
+- El detalle del evento dice cómo se repite («Se repite cada mes», «Se repite cada 6 meses»…) y cuándo es la próxima vez.
+- Los eventos que ya se repetían cada año siguen igual.
+
 ## 0.20.0 — 2026-12-02
 
 Informes de errores con Firebase y las tomas con alarma suenan como una alarma de verdad.
