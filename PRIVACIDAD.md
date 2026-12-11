@@ -44,9 +44,9 @@ En Calendario › Festivos puedes pulsar «Comparar con fuente en línea». Solo
 
 La versión que se distribuye fuera de Google Play comprueba si hay una versión nueva consultando el repositorio público de lanzamientos en GitHub. No envía datos personales. La versión de Google Play no incluye esta función: Google Play actualiza la app.
 
-## 3. Reloj Amazfit (ATEMPO Pro)
+## 3. Reloj Amazfit (solo versión fuera de Google Play)
 
-Si vinculas un reloj Amazfit, el intercambio se hace mediante un servidor **local del propio teléfono (127.0.0.1)**, al que solo puede acceder la app Zepp instalada en el mismo teléfono con un código de vinculación temporal. El reloj solo lee las próximas alarmas (hora y nombre). ATEMPO no envía esos datos a Internet; el trayecto entre la app Zepp y el reloj lo gestiona la propia app Zepp, sujeta a su política de privacidad.
+El reloj Amazfit existe únicamente en la versión de ATEMPO que se distribuye fuera de Google Play y no forma parte de ATEMPO Pro. La versión de Google Play no incluye esta función. Si en la otra versión vinculas un reloj Amazfit, el intercambio se hace mediante un servidor **local del propio teléfono (127.0.0.1)**, al que solo puede acceder la app Zepp instalada en el mismo teléfono con un código de vinculación temporal. El reloj solo lee las próximas alarmas (hora y nombre). ATEMPO no envía esos datos a Internet; el trayecto entre la app Zepp y el reloj lo gestiona la propia app Zepp, sujeta a su política de privacidad.
 
 ## 4. Permisos
 
@@ -70,4 +70,4 @@ Si esta política cambia, se actualizará este documento y su fecha de vigencia.
 
 **Effective 2026-12-04.** ATEMPO (alarms, tasks, notes, medications, calendar) keeps all your data **on your phone only**. There are no accounts, no ads and no ATEMPO servers; we do not sell or share personal data. Medication data is health data and never leaves the device. QR/photo alarm challenges store only a code text or a small numeric signature, never photos.
 
-What leaves the device: (1) **Firebase Crashlytics** error reports (device model, Android version, app version, crashes, and late/missed alarm diagnostics with internal numeric IDs; never names or content), which you can turn off in Settings › Error reports; (2) the one-time **ATEMPO Pro** purchase, handled entirely by **Google Play** (ATEMPO never sees payment data); (3) an optional, user-triggered holiday check against the public Nager.Date service (country code and year only). The Amazfit watch bridge is local to the phone (127.0.0.1). Contact: andresmesino1111@gmail.com.
+What leaves the device: (1) **Firebase Crashlytics** error reports (device model, Android version, app version, crashes, and late/missed alarm diagnostics with internal numeric IDs; never names or content), which you can turn off in Settings › Error reports; (2) the one-time **ATEMPO Pro** purchase, handled entirely by **Google Play** (ATEMPO never sees payment data); (3) an optional, user-triggered holiday check against the public Nager.Date service (country code and year only). The optional Amazfit watch bridge exists only in the version distributed outside Google Play (not part of ATEMPO Pro) and is local to the phone (127.0.0.1). Contact: andresmesino1111@gmail.com.
