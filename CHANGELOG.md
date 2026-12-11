@@ -1,5 +1,33 @@
 # Registro de cambios de ATEMPO
 
+## 0.22.0 — 2026-12-11
+
+ATEMPO llega a Google Play con ATEMPO Pro, y en este canal Pro viene incluido y desbloqueado.
+
+### Novedades
+- ATEMPO Pro (pago único en Google Play, sin suscripción ni anuncios): temas de alarma, retos avanzados y estadísticas y logros. En esta versión de GitHub ya está activo, sin comprar nada.
+- Nueva pantalla «ATEMPO Pro» y su sección en Configuración.
+- Medicamentos: la duración del tratamiento ahora puede ser por número de tomas (1 a 999). Solo cuentan las tomas marcadas como «Tomada»; si omites una, no se descuenta y el tratamiento se extiende una toma. La tarjeta y el detalle muestran «Quedan X tomas» y, al llegar al total, el tratamiento se finaliza solo.
+
+### Correcciones
+- Medicamentos: la app ya no se cierra al marcar una toma «Sin registro» desde el historial.
+
+### Mejoras
+- Alarmas más puntuales, arranque previo: 5 minutos antes de cada alarma, ATEMPO se despierta por separado y espera la hora exacta dentro de la app, así suena a tiempo aunque el teléfono (HiOS en TECNO) retenga el aviso del sistema unos minutos. Durante esos 5 minutos verás una notificación discreta «Alarma a las 5:30». Si la alarma se edita, desactiva u omite mientras tanto, no suena. No aplica a tomas de medicamento ni a alarmas o postergaciones de 5 minutos o menos.
+- Alarmas más puntuales, aviso «Ahorro de batería activo»: con el ahorro activado y una alarma en las próximas 24 horas, ATEMPO avisa que podría no sonar, con acceso a los ajustes de batería. En el ahorro extremo ninguna app de terceros puede sonar.
+- Alarmas más puntuales, motivo del retraso: si una alarma suena tarde porque ATEMPO estaba cerrado (ahorro extremo o inicio automático apagado), el historial lo explica y el informe de errores lleva ese motivo en vez de «el sistema la entregó tarde».
+- Medicamentos: el historial de tomas del detalle ahora muestra las tomas pasadas sin registro (hasta 60 días) con «Marcar tomada» y «Marcar omitida», para que «Quedan X tomas» cuadre con la caja.
+- Medicamentos: una toma que marcas como tomada u omitida antes de su hora ya no aparece en «Próximas tomas», quita su aviso anticipado al instante y no suena ni notifica a la hora programada.
+- Medicamentos: la última toma de la noche del último día del tratamiento (por ejemplo, las 10:30 p. m.) ahora sí avisa; antes podía no sonar.
+- Informes de errores: una toma que no avisó o avisó con más de 60 segundos de retraso se informa como las alarmas (solo el tipo y un número interno, sin nombre ni dosis).
+- Medicamentos: en el historial, las tomas «Sin registro» van en su propia tarjeta; las demás filas tienen un menú «⋮» (Marcar omitida / Marcar tomada) y las tomas realizadas llevan un chulito verde.
+- Medicamentos: «Próximas tomas» (detalle e Inicio) ya no muestra más tomas de las que quedan cuando la duración es por número de tomas.
+- Medicamentos: la dosis en singular cuando es 1 («1 tableta», «1 cápsula», «1 gota»).
+- TECNO / HiOS: el aviso de «Inicio automático» ya no reaparece tras cada actualización; solo al instalar la app de cero (las actualizaciones conservan el ajuste).
+- El reloj Amazfit sigue solo en esta versión de GitHub y no forma parte de ATEMPO Pro.
+- Lo gratuito no cambia: alarmas, tareas, notas, medicamentos, calendario y retos de cálculo.
+- Las alarmas que ya tenían un tema o un reto guardado siguen funcionando igual.
+
 ## 0.21.0 — 2026-12-04
 
 Los eventos del calendario ahora se pueden repetir cada semana, mes, semestre o año, o cada cierto número de ellos.
