@@ -1,5 +1,20 @@
 # Registro de cambios de ATEMPO
 
+## 0.24.0 — 2026-12-14
+
+Las alarmas nuevas se llaman «Alarma», «Alarma 2»… por defecto y el calendario ahora tiene una vista de cumpleaños.
+
+### Novedades
+- Calendario → «Cumpleaños»: lista de las personas que cumplen años, ordenada por el próximo cumpleaños («Hoy», «Mañana», «en N días») y con la edad que cumplen cuando se conoce el año de nacimiento.
+- Nuevo tipo de evento «Cumpleaños»: escribes el nombre de la persona y su fecha de nacimiento; se repite cada año, avisa el día y se ve en la cuadrícula del calendario.
+
+### Correcciones
+- Sin correcciones en esta versión.
+
+### Mejoras
+- Una alarma nueva viene con el nombre «Alarma» (o «Alarma 2», «Alarma 3»… si ya existen); si dejas el nombre vacío al guardar, se usa ese nombre.
+- Quien nació un 29 de febrero celebra el 28 de febrero en los años no bisiestos.
+
 ## 0.23.0 — 2026-12-14
 
 Ahora puedes exportar un respaldo de tus datos y importarlo en otra ATEMPO, por ejemplo al pasar de la versión de GitHub a la de Google Play.
