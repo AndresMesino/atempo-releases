@@ -1,5 +1,21 @@
 # Registro de cambios de ATEMPO
 
+## 0.23.0 — 2026-12-14
+
+Ahora puedes exportar un respaldo de tus datos y importarlo en otra ATEMPO, por ejemplo al pasar de la versión de GitHub a la de Google Play.
+
+### Novedades
+- Configuración → Respaldo → «Exportar respaldo»: guarda alarmas, medicamentos (con sus imágenes), tareas, notas y calendario en un archivo .zip que eliges dónde guardar.
+- Configuración → Respaldo → «Importar respaldo»: reemplaza todos los datos de ATEMPO por los del archivo, previa confirmación. La app se reinicia y vuelve a programar todas las alarmas.
+- Sirve para pasar tus datos de la ATEMPO de GitHub a la de Google Play: exportas en una e importas en la otra.
+
+### Correcciones
+- Sin correcciones en esta versión.
+
+### Mejoras
+- El respaldo es un archivo local: ATEMPO no lo sube a ningún sitio. No incluye preferencias, tonos importados de otras apps ni la compra de Pro.
+- Un respaldo de una versión más nueva de ATEMPO se rechaza con un aviso; uno de una versión anterior se acepta y se actualiza solo.
+
 ## 0.22.0 — 2026-12-11
 
 ATEMPO llega a Google Play con ATEMPO Pro, y en este canal Pro viene incluido y desbloqueado.
